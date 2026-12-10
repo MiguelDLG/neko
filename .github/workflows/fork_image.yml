@@ -21,7 +21,7 @@ on:
       base_tag:
         description: 'Upstream image tag to layer on'
         required: false
-        default: 'latest'
+        default: '3.1.6'
 
 jobs:
   build:
@@ -32,7 +32,7 @@ jobs:
       packages: write
     env:
       APP: ${{ github.event.inputs.app || 'firefox' }}
-      BASE_TAG: ${{ github.event.inputs.base_tag || 'latest' }}
+      BASE_TAG: ${{ github.event.inputs.base_tag || '3.1.6' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
