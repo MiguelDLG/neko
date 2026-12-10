@@ -9,7 +9,7 @@
 # master (see the "upstream" remote), so the server binary matches the runtime
 # libraries (gstreamer, xorg) shipped in the base image.
 
-ARG BASE_IMAGE=ghcr.io/m1k1o/neko/firefox:latest
+ARG BASE_IMAGE=ghcr.io/m1k1o/neko/firefox:3.1.6
 
 #
 # server
